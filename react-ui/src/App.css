@@ -1,0 +1,99 @@
+body {
+margin: 0;
+font-family: "Inter", sans-serif;
+background: #0f172a;
+color: #e2e8f0;
+}
+
+.app {
+padding: 30px;
+}
+
+.title {
+text-align: center;
+margin-bottom: 30px;
+}
+
+/* KPI */
+.kpi-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+margin-bottom: 30px;
+}
+
+.card {
+background: #1e293b;
+padding: 20px;
+border-radius: 12px;
+text-align: center;
+}
+
+/* Chart */
+.chart-box {
+background: #1e293b;
+padding: 20px;
+border-radius: 12px;
+margin-bottom: 20px;
+}
+
+/* Search */
+.search-box {
+display: flex;
+align-items: center;
+gap: 10px;
+background: #1e293b;
+padding: 10px;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+
+.search-box input {
+background: transparent;
+border: none;
+outline: none;
+color: white;
+width: 100%;
+}
+
+/* Table */
+.table-container {
+background: #1e293b;
+padding: 20px;
+border-radius: 12px;
+}
+
+table {
+width: 100%;
+}
+
+th, td {
+padding: 10px;
+}
+
+thead {
+background: #334155;
+}
+
+.status.open {
+color: #22c55e;
+}
+
+.status.under_review {
+color: #facc15;
+}
+
+.status.closed {
+color: #38bdf8;
+}
+
+/* AI Panel */
+.ai-panel {
+position: fixed;
+right: 20px;
+bottom: 20px;
+width: 300px;
+background: #1e293b;
+padding: 20px;
+border-radius: 12px;
+}
